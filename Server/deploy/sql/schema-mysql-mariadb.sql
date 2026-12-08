@@ -1,4 +1,5 @@
 -- Copyright (c) 2026 Alan <alan.xiao@cionsiu.com>
+-- SPDX-License-Identifier: AGPL-3.0-only
 -- ==============================================================================
 -- LG-for-BGP Relational Database Schema for MySQL 8.4+ / 9.x & MariaDB 11.x
 -- Compatible with Debian 13 (Trixie) & Ubuntu 24.04 LTS (Noble) or higher

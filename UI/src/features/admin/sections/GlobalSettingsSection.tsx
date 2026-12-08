@@ -1,4 +1,5 @@
 // Copyright (c) 2026 Alan <alan.xiao@cionsiu.com>
+// SPDX-License-Identifier: AGPL-3.0-only
 import React from 'react';
 import { api } from '../../../api';
 import { DEFAULT_FAVICON_DATA_URL, MAX_ICON_FILE_BYTES } from '../../../hooks/usePortalMeta';

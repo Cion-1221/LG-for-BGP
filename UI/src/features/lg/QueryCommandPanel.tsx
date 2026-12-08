@@ -1,4 +1,5 @@
 // Copyright (c) 2026 Alan <alan.xiao@cionsiu.com>
+// SPDX-License-Identifier: AGPL-3.0-only
 import React from 'react';
 import { ThemeTokens } from '../../hooks/useTheme';
 import { POPGroup, QueryType, RouteViewID, RouteViewMeta } from '../../types';

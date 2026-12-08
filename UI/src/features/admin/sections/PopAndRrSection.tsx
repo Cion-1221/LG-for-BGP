@@ -1,4 +1,5 @@
 // Copyright (c) 2026 Alan <alan.xiao@cionsiu.com>
+// SPDX-License-Identifier: AGPL-3.0-only
 import React, { useMemo, useState } from 'react';
 import { api } from '../../../api';
 import { ThemeTokens } from '../../../hooks/useTheme';

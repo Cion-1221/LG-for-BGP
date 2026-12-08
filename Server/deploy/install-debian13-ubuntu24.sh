@@ -1,5 +1,6 @@
 #!/usr/bin/env bash
 # Copyright (c) 2026 Alan <alan.xiao@cionsiu.com>
+# SPDX-License-Identifier: AGPL-3.0-only
 # ==============================================================================
 # Automated Setup Script for Debian 13 (Trixie) / Ubuntu 24.04 LTS (Noble)+
 # Architecture:

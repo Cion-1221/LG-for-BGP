@@ -1,4 +1,5 @@
 -- Copyright (c) 2026 Alan <alan.xiao@cionsiu.com>
+-- SPDX-License-Identifier: AGPL-3.0-only
 -- ==============================================================================
 -- LG-for-BGP Embedded SQLite3 Database Schema Reference
 -- Ideal for minimal Linux appliances (e.g., VyOS) or single-node deployments

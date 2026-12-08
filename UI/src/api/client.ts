@@ -1,4 +1,5 @@
 // Copyright (c) 2026 Alan <alan.xiao@cionsiu.com>
+// SPDX-License-Identifier: AGPL-3.0-only
 const API_BASE =
   (import.meta as unknown as { env?: { VITE_API_BASE_URL?: string } }).env?.VITE_API_BASE_URL ||
   (window as unknown as { LG_API_BASE_URL?: string }).LG_API_BASE_URL ||

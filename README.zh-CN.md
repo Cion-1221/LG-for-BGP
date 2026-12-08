@@ -1,6 +1,7 @@
 # LG-for-BGP — 多实例 / 多引擎 BGP Looking Glass 系统
 
-> **语言 / Language**: [English (README.md)](README.md) | **简体中文**
+> **语言 / Language**: [English (README.md)](README.md) | **简体中文**  
+> **开源协议 / License**: [GNU AGPLv3 (AGPL-3.0-only)](LICENSE)
 
 开源、运营商级 **BGP Looking Glass** 路由查询与透视平台，同时支持 **单张全局路由表（Single Global RIB）** 与 **多路由实例隔离（Multi-VRF / Multi-Instance）** 架构，原生兼容 **GoBGP (Native gRPC)**、**BIRD 2** 与 **FRRouting (FRR) / VyOS** 三大路由反射器引擎。
 
@@ -155,3 +156,11 @@ sudo systemctl enable --now lg-server
 
 * **用户 Looking Glass 查询前台**：`http://<服务器IP>/`
 * **管理员后台控制台**：`http://<服务器IP>/console`（取决于 `config.yaml` 的 `admin_path`；初始账号：`admin` / `Admin@123456`）。
+
+---
+
+## 6. 开源协议
+
+本项目基于 **GNU Affero General Public License v3.0 (`AGPL-3.0-only`)** 协议开源，完整协议内容请参阅 [LICENSE](LICENSE) 文件。
+
+Copyright (c) 2026 [Alan](mailto:alan.xiao@cionsiu.com)

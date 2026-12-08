@@ -1,4 +1,5 @@
 // Copyright (c) 2026 Alan <alan.xiao@cionsiu.com>
+// SPDX-License-Identifier: AGPL-3.0-only
 package models
 
 // RouteViewID identifies a logical BGP routing table / instance configured in the system.

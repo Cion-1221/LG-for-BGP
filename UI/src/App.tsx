@@ -1,4 +1,5 @@
 // Copyright (c) 2026 Alan <alan.xiao@cionsiu.com>
+// SPDX-License-Identifier: AGPL-3.0-only
 import React, { useCallback, useEffect, useMemo, useState } from 'react';
 import { api, setToken } from './api';
 import { NotFoundView } from './components/common/NotFoundView';

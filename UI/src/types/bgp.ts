@@ -1,4 +1,5 @@
 // Copyright (c) 2026 Alan <alan.xiao@cionsiu.com>
+// SPDX-License-Identifier: AGPL-3.0-only
 import { RouteViewID, RouteViewMeta } from './topology';
 
 export type QueryType = 'prefix' | 'aspath' | 'community';

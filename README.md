@@ -1,6 +1,7 @@
 # LG-for-BGP — Multi-Instance / Multi-Engine BGP Looking Glass
 
-> **Language**: **English (Default)** | [Chinese Documentation (README.zh-CN.md)](README.zh-CN.md)
+> **Language**: **English (Default)** | [Chinese Documentation (README.zh-CN.md)](README.zh-CN.md)  
+> **License**: [GNU AGPLv3 (AGPL-3.0-only)](LICENSE)
 
 An open-source, carrier-grade **BGP Looking Glass** supporting both **Single Global RIB** and **Multi-VRF / Multi-Instance** routing architectures across **GoBGP (Native gRPC)**, **BIRD 2**, and **FRRouting (FRR) / VyOS**.
 
@@ -155,3 +156,11 @@ sudo systemctl enable --now lg-server
 
 * **User Looking Glass Portal**: `http://<server-ip>/`
 * **Admin Console Portal**: `http://<server-ip>/console` (depends on `admin_path` in `config.yaml`; initial login: `admin` / `Admin@123456`).
+
+---
+
+## 6. License
+
+This project is licensed under the **GNU Affero General Public License v3.0 (`AGPL-3.0-only`)**. See the [LICENSE](LICENSE) file for the full license text.
+
+Copyright (c) 2026 [Alan](mailto:alan.xiao@cionsiu.com)
